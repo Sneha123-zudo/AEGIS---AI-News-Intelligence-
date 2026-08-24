@@ -1,0 +1,6 @@
+{
+  "name": "Aegis AI News Intelligence",
+  "description": "Enterprise-grade AI News Intelligence & Media Monitoring Platform featuring automated story clustering, sentiment & bias analysis, real-time knowledge graph, executive briefings, and AI Copilot.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
